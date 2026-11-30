@@ -16,12 +16,12 @@
  "monthEnd50": -1478,
  "monthEndRerouted": -114,
  "forward": {
-  "through": 1795456800000,
-  "entryHours": 1103,
-  "plans": 46326,
-  "liquidated50": 0.373,
-  "forecast50": 0.334,
-  "liquidatedAsFiled": 0.089,
+  "through": 1796065200000,
+  "entryHours": 1272,
+  "plans": 53424,
+  "liquidated50": 0.383,
+  "forecast50": 0.356,
+  "liquidatedAsFiled": 0.091,
   "liquidatedRerouted": 0
  }
 }
