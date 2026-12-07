@@ -9,11 +9,11 @@ commits the result. Nothing here is tuned on what it finds; it only keeps score.
 Plans are the study's Day test: the app's default stop and target (2.5% and 6%), 400 USDT of
 margin, long and short, 10x, 20x and 50x, held at most 24 hours, entered at every hour.
 
-Candles on file through 2026-11-30 19:00 UTC. Entries from 2026-10-07 20:00 to 2026-11-29 19:00 UTC.
+Candles on file through 2026-12-07 19:00 UTC. Entries from 2026-10-07 20:00 to 2026-12-06 19:00 UTC.
 
 | Period | Entry hours | Plans | 50x liquidated as filed | Preflight forecast for 50x | Liquidated as filed, all | Liquidated re-routed | Mean as filed | Mean re-routed | Worst 5% as filed | Worst 5% re-routed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| All forward hours | 1,272 | 53,424 | 38.3% | 35.6% | 9.1% | 0.0% | -17.69 | -3.79 | -400.00 | -113.75 |
+| All forward hours | 1,440 | 60,480 | 39.3% | 37.1% | 9.3% | 0.0% | -16.32 | -3.43 | -400.00 | -113.69 |
 | Week of 2026-10-05 | 100 | 4,200 | 22.4% | 24.1% | 5.3% | 0.0% | -22.74 | -5.33 | -400.00 | -84.64 |
 | Week of 2026-10-12 | 168 | 7,056 | 33.9% | 24.5% | 8.1% | 0.0% | -18.70 | -3.90 | -400.00 | -94.17 |
 | Week of 2026-10-19 | 168 | 7,056 | 29.3% | 27.4% | 7.0% | 0.0% | -20.40 | -4.62 | -400.00 | -95.00 |
@@ -21,7 +21,8 @@ Candles on file through 2026-11-30 19:00 UTC. Entries from 2026-10-07 20:00 to 2
 | Week of 2026-11-02 | 168 | 7,056 | 43.8% | 35.9% | 10.4% | 0.0% | 0.99 | -0.02 | -400.00 | -114.82 |
 | Week of 2026-11-09 | 168 | 7,056 | 46.8% | 41.5% | 11.2% | 0.0% | -22.45 | -4.16 | -400.00 | -114.06 |
 | Week of 2026-11-16 | 168 | 7,056 | 51.8% | 47.6% | 12.3% | 0.0% | -20.56 | -2.74 | -400.00 | -119.48 |
-| Week of 2026-11-23 | 164 | 6,888 | 44.2% | 49.5% | 10.5% | 0.0% | -26.79 | -6.75 | -400.00 | -118.30 |
+| Week of 2026-11-23 | 168 | 7,056 | 44.6% | 49.5% | 10.6% | 0.0% | -27.10 | -6.82 | -400.00 | -118.30 |
+| Week of 2026-11-30 | 164 | 6,888 | 46.5% | 48.5% | 11.1% | 0.0% | -5.13 | -0.56 | -400.00 | -112.83 |
 
 For comparison, the frozen study's Day test: 50x liquidated 24.2% as filed against a forecast of
 25.3%; 5.8% of all plans liquidated as filed and none re-routed; mean -18.35 as filed and -3.60
